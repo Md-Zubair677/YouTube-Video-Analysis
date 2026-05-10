@@ -1,0 +1,14 @@
+# Output data
+output/
+
+# Environment & secrets
+.env
+secrets.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Spark logs
+derby.log
+metastore_db/
